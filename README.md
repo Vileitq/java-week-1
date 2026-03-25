@@ -1,4 +1,3 @@
-This repository is initially imported from Hack Your Future teacher https://github.com/sammou00.
 # Week 1: Java & Programming Basics
 
 Welcome to your first week of Java programming! This week lays the foundation for your journey into backend development.
@@ -23,3 +22,5 @@ Welcome to your first week of Java programming! This week lays the foundation fo
 Build a simple Java calculator that can perform basic arithmetic operations.
 
 ---
+
+This repository is initially imported from Hack Your Future teacher https://github.com/sammou00.
